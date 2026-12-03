@@ -67,7 +67,7 @@ def vagent():
 	global VAGENT
 	if not VAGENT:
 		from venvr import getagent
-		VAGENT = getagent("kovo", ["kokoro", "soundfile"])
+		VAGENT = getagent("kovo", ["kokoro", "soundfile"], "uv:3.12") # kokoro needs python < 3.13
 		VAGENT.register(Kvox)
 	return VAGENT
 

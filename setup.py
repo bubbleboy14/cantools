@@ -23,7 +23,7 @@ setup(
     zip_safe = False,
     install_requires = [
         "babyweb >= 0.1.4.5",
-        "venvr >= 0.1.5.8",
+        "venvr >= 0.1.5.9",
         "fyg >= 0.1.7.13",
         "rel >= 0.4.9.27",
         "dez >= 0.10.10.56",
